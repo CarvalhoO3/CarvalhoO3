@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="36" viewBox="0 0 167 36">
+<rect x="1" y="1" width="165" height="34" rx="6" fill="#14171c" stroke="#3a4048" stroke-width="1.5"/>
+<text x="16" y="23" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#e6edf3">Sem movimento</text>
+<path d="M137 18 h12 M144 12 l6 6 l-6 6" stroke="#e6edf3" stroke-width="2" fill="none" stroke-linecap="square"/>
+</svg>

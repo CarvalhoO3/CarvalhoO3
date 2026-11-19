@@ -1,46 +1,59 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=+++Hello,+I'm+Luan+Carvalho;Passionate+about+technology+and+AI" alt="Typing SVG">
-  </a>
-  
-  <br><br>
+<p align="right">
+<a href="README.md"><img src="assets/btn-pt-on.svg" alt="PT · Português" height="36"></a> <a href="README.en.md"><img src="assets/btn-en.svg" alt="EN · English" height="36"></a> <a href="sem-movimento.md"><img src="assets/btn-static.svg" alt="Sem movimento" height="36"></a>
+</p>
 
-  <div id="info_me" align="center">
-  
-  Data Analyst. <br>
-  𝚌𝚞𝚛𝚛𝚎𝚗𝚝𝚕𝚢 𝚏𝚘𝚌𝚞𝚜𝚎𝚍 𝚘𝚗 Java, AI 
-  
-  <br><br>
+<p align="center">
+  <img src="assets/banner-pt.svg" alt="Luan Carvalho · dados, automação e IA" width="100%">
+</p>
 
-  <div>
-    <img align="center" alt="Luan-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-    <img align="center" alt="Luan-C++" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg">
-    <img align="center" alt="Luan-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  </div>
+## Luan Carvalho
 
-  <br><br>
+**Estudante de Ciência da Computação (5º de 8 semestres) · Amparo, SP**
 
-  <div> 
-    <a href="https://www.linkedin.com/in/luan-carvalh0/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-    </a>
-    <a href="https://github.com/CarvalhoO3" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-    </a>
-    <a href="mailto:lukeluan242@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-    </a>
-  </div>
+Construo ferramentas que tiram trabalho manual do caminho: painéis de dados, automações e assistentes com IA, principalmente para quem vende em marketplace.
 
-  <br><br>
+Trabalho com Python, JavaScript/TypeScript e Java. Gosto de problema concreto: entender o número, automatizar o que se repete e entregar algo que funcione no dia a dia.
 
-  <div>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img height="180em" src="https://github-readme-stats.vercel.app/api?username=CarvalhoO3&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true"/>
-    </a>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarvalhoO3&layout=compact&langs_count=6&theme=vision-friendly-dark"/>
-    </a>
-  </div>
+<p>
+<a href="#projetos"><img src="assets/btn-projetos.svg" alt="Projetos" height="36"></a> <a href="#tecnologias"><img src="assets/btn-tecnologias.svg" alt="Tecnologias" height="36"></a> <a href="#em-andamento"><img src="assets/btn-andamento.svg" alt="Em andamento" height="36"></a> <a href="#atividade"><img src="assets/btn-atividade.svg" alt="Atividade" height="36"></a> <a href="#contato"><img src="assets/btn-contato.svg" alt="Contato" height="36"></a>
+</p>
 
-</div>
+## Projetos
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Central operacional: tarefas, clientes e rotinas em um só painel | HTML · CSS · JS |
+| [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Painel de vendas, clientes, financeiro e onboarding pós-compra | TypeScript |
+| [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Página de totem interativo comemorativo | HTML |
+| [Projetos-Python](https://github.com/CarvalhoO3/Projetos-Python) | Projetos em Python, do básico ao avançado | Python |
+| [Estudos-Java](https://github.com/CarvalhoO3/Estudos-Java) | Fundamentos e orientação a objetos em Java | Java |
+| [Projetos-C](https://github.com/CarvalhoO3/Projetos-C) | Exercícios e projetos em C/C++ | C · C++ |
+
+Também tenho projetos privados: relatórios automáticos de contas, painéis de margem para vendedores e um assistente técnico com OCR e IA local (Ollama + Llama).
+
+## Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,nodejs,react,firebase,cloudflare,git,github,linux,vscode&theme=dark" alt="Tecnologias">
+</p>
+
+## Em andamento
+
+- **Análise de lucro para marketplace** · custo, tarifa e frete de cada anúncio em um painel só.
+- **Relatórios automáticos** · leitura de dados semanais e envio pronto, rodando na nuvem (Cloudflare Workers).
+- **IA local** · triagem de chamados com OCR e modelo rodando na própria máquina, sem custo de API.
+
+## Atividade
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CarvalhoO3&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0d10&title_color=ff8a00&icon_color=ff8a00&text_color=c9d1d9&border_color=2a3038" alt="Estatísticas">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarvalhoO3&layout=compact&langs_count=6&bg_color=0b0d10&title_color=ff8a00&icon_color=ff8a00&text_color=c9d1d9&border_color=2a3038" alt="Linguagens">
+</p>
+
+## Contato
+
+<p>
+  <a href="https://www.linkedin.com/in/luan-carvalh0/"><img src="https://img.shields.io/badge/LinkedIn-14171c?style=for-the-badge&logo=linkedin&logoColor=ff8a00" alt="LinkedIn"></a>
+  <a href="mailto:lukeluan242@gmail.com"><img src="https://img.shields.io/badge/E--mail-14171c?style=for-the-badge&logo=gmail&logoColor=ff8a00" alt="E-mail"></a>
+  <a href="https://github.com/CarvalhoO3"><img src="https://img.shields.io/badge/GitHub-14171c?style=for-the-badge&logo=github&logoColor=ff8a00" alt="GitHub"></a>
+</p>
