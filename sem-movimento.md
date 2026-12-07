@@ -25,6 +25,7 @@ Trabalho com SQL, Python (pandas), JavaScript/TypeScript e Java. Gosto de proble
 | Projeto | O que faz | Stack |
 |---|---|---|
 | [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Análise de dados:** 97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel | SQL · Python · pandas |
+| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | **Análise de dados:** 4,3 milhões de reclamações do Consumidor.gov.br, SQL e painel interativo | SQL · Python · pandas |
 | [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Análise de dados:** preços da ANP em 422 postos de Campinas e região, SQL e painel | SQL · Python · pandas |
 | [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Análise de dados:** rotatividade de funcionários, fatores de risco e regressão logística | SQL · Python · pandas |
 | [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Análise de dados:** poupança x CDI descontando a inflação, séries do Banco Central | SQL · Python · pandas |

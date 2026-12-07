@@ -25,6 +25,7 @@ I work with SQL, Python (pandas), JavaScript/TypeScript and Java. I like concret
 | Project | What it does | Stack |
 |---|---|---|
 | [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Data analysis:** 97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard | SQL · Python · pandas |
+| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | **Data analysis:** 4.3 million consumer complaints from Consumidor.gov.br, SQL and interactive dashboard | SQL · Python · pandas |
 | [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Data analysis:** fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard | SQL · Python · pandas |
 | [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Data analysis:** employee turnover, risk factors and logistic regression | SQL · Python · pandas |
 | [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Data analysis:** savings vs. CDI after inflation, Brazilian Central Bank series | SQL · Python · pandas |
