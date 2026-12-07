@@ -12,7 +12,7 @@
 
 I build tools that take manual work out of the way: data dashboards, automations and AI assistants, mainly for marketplace sellers.
 
-I work with Python, JavaScript/TypeScript and Java. I like concrete problems: understand the numbers, automate what repeats, and ship something that works day to day.
+I work with SQL, Python (pandas), JavaScript/TypeScript and Java. I like concrete problems: understand the numbers, automate what repeats, and ship something that works day to day.
 
 <p>
 <a href="#projects"><img src="assets/btn-projects.svg" alt="Projects" height="36"></a> <a href="#stack"><img src="assets/btn-stack.svg" alt="Stack" height="36"></a> <a href="#in-progress"><img src="assets/btn-progress.svg" alt="In progress" height="36"></a> <a href="#activity"><img src="assets/btn-activity.svg" alt="Activity" height="36"></a> <a href="#contact"><img src="assets/btn-contact.svg" alt="Contact" height="36"></a>
@@ -22,6 +22,7 @@ I work with Python, JavaScript/TypeScript and Java. I like concrete problems: un
 
 | Project | What it does | Stack |
 |---|---|---|
+| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Data analysis:** 97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard | SQL · Python · pandas |
 | [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Operations hub: tasks, clients and routines in one dashboard | HTML · CSS · JS |
 | [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Sales, clients, finance and post-purchase onboarding dashboard | TypeScript |
 | [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Interactive commemorative kiosk page | HTML |
@@ -34,7 +35,7 @@ Private work includes automated account reports, margin dashboards for sellers a
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,nodejs,react,firebase,cloudflare,git,github,linux,vscode&theme=dark" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=python,sqlite,java,cpp,c,js,ts,html,css,nodejs,react,firebase,cloudflare,git,github,linux,vscode&theme=dark" alt="Stack">
 </p>
 
 ## In progress

@@ -12,7 +12,7 @@
 
 Construo ferramentas que tiram trabalho manual do caminho: painéis de dados, automações e assistentes com IA, principalmente para quem vende em marketplace.
 
-Trabalho com Python, JavaScript/TypeScript e Java. Gosto de problema concreto: entender o número, automatizar o que se repete e entregar algo que funcione no dia a dia.
+Trabalho com SQL, Python (pandas), JavaScript/TypeScript e Java. Gosto de problema concreto: entender o número, automatizar o que se repete e entregar algo que funcione no dia a dia.
 
 <p>
 <a href="#projetos"><img src="assets/btn-projetos.svg" alt="Projetos" height="36"></a> <a href="#tecnologias"><img src="assets/btn-tecnologias.svg" alt="Tecnologias" height="36"></a> <a href="#em-andamento"><img src="assets/btn-andamento.svg" alt="Em andamento" height="36"></a> <a href="#atividade"><img src="assets/btn-atividade.svg" alt="Atividade" height="36"></a> <a href="#contato"><img src="assets/btn-contato.svg" alt="Contato" height="36"></a>
@@ -22,6 +22,7 @@ Trabalho com Python, JavaScript/TypeScript e Java. Gosto de problema concreto: e
 
 | Projeto | O que faz | Stack |
 |---|---|---|
+| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Análise de dados:** 97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel | SQL · Python · pandas |
 | [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Central operacional: tarefas, clientes e rotinas em um só painel | HTML · CSS · JS |
 | [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Painel de vendas, clientes, financeiro e onboarding pós-compra | TypeScript |
 | [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Página de totem interativo comemorativo | HTML |
@@ -34,7 +35,7 @@ Também tenho projetos privados: relatórios automáticos de contas, painéis de
 ## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css,nodejs,react,firebase,cloudflare,git,github,linux,vscode&theme=dark" alt="Tecnologias">
+  <img src="https://skillicons.dev/icons?i=python,sqlite,java,cpp,c,js,ts,html,css,nodejs,react,firebase,cloudflare,git,github,linux,vscode&theme=dark" alt="Tecnologias">
 </p>
 
 ## Em andamento
