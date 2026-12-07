@@ -20,9 +20,15 @@ I work with SQL, Python (pandas), JavaScript/TypeScript and Java. I like concret
 
 ## Projects
 
+**Portfolio with the dashboards:** [carvalhoo3.github.io](https://carvalhoo3.github.io/)
+
 | Project | What it does | Stack |
 |---|---|---|
 | [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Data analysis:** 97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard | SQL · Python · pandas |
+| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Data analysis:** fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard | SQL · Python · pandas |
+| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Data analysis:** employee turnover, risk factors and logistic regression | SQL · Python · pandas |
+| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Data analysis:** savings vs. CDI after inflation, Brazilian Central Bank series | SQL · Python · pandas |
+| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | **Data tool:** splits a bank statement into categories and finds recurring charges | SQL · Python · pandas |
 | [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Operations hub: tasks, clients and routines in one dashboard | HTML · CSS · JS |
 | [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Sales, clients, finance and post-purchase onboarding dashboard | TypeScript |
 | [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Interactive commemorative kiosk page | HTML |

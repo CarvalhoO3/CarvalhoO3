@@ -20,9 +20,15 @@ Trabalho com SQL, Python (pandas), JavaScript/TypeScript e Java. Gosto de proble
 
 ## Projetos
 
+**Portfólio com os painéis:** [carvalhoo3.github.io](https://carvalhoo3.github.io/)
+
 | Projeto | O que faz | Stack |
 |---|---|---|
 | [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Análise de dados:** 97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel | SQL · Python · pandas |
+| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Análise de dados:** preços da ANP em 422 postos de Campinas e região, SQL e painel | SQL · Python · pandas |
+| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Análise de dados:** rotatividade de funcionários, fatores de risco e regressão logística | SQL · Python · pandas |
+| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Análise de dados:** poupança x CDI descontando a inflação, séries do Banco Central | SQL · Python · pandas |
+| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | **Ferramenta de dados:** separa o extrato do banco por categoria e acha cobranças fixas | SQL · Python · pandas |
 | [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Central operacional: tarefas, clientes e rotinas em um só painel | HTML · CSS · JS |
 | [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Painel de vendas, clientes, financeiro e onboarding pós-compra | TypeScript |
 | [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Página de totem interativo comemorativo | HTML |
