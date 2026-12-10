@@ -22,18 +22,43 @@ I work with SQL, Python (pandas), JavaScript/TypeScript and Java. I like concret
 
 **Portfolio with the dashboards:** [carvalhoo3.github.io](https://carvalhoo3.github.io/)
 
+<!-- projetos-dados:inicio -->
+### Featured
+
 | Project | What it does | Stack |
 |---|---|---|
-| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Data analysis:** 97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard | SQL · Python · pandas |
-| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | **Data analysis:** 4.3 million consumer complaints from Consumidor.gov.br, SQL and interactive dashboard | SQL · Python · pandas |
-| [contas-a-receber-pme](https://github.com/CarvalhoO3/contas-a-receber-pme) | **Data analysis:** accounts receivable of a fictional distributor, aging, DSO and cash forecast | SQL · Python · pandas |
-| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Data analysis:** fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard | SQL · Python · pandas |
-| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Data analysis:** employee turnover, risk factors and logistic regression | SQL · Python · pandas |
-| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Data analysis:** savings vs. CDI after inflation, Brazilian Central Bank series | SQL · Python · pandas |
-| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | **Data tool:** splits a bank statement into categories and finds recurring charges | SQL · Python · pandas |
-| [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Operations hub: tasks, clients and routines in one dashboard | HTML · CSS · JS |
-| [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Sales, clients, finance and post-purchase onboarding dashboard | TypeScript |
-| [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Interactive commemorative kiosk page | HTML |
+| [margem-viva-estudo](https://github.com/CarvalhoO3/margem-viva-estudo) | My own product end to end: Firebase, Cloudflare Worker, Mercado Livre OAuth and 240 tests | Firebase (Auth · Firestore · Hosting) |
+| [raio-x-vendedor-ml](https://github.com/CarvalhoO3/raio-x-vendedor-ml) | Browser tool: real margin per Mercado Livre listing, ABC curve and next steps | SQL · Python · Playwright |
+| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | 97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard | SQL · Python · pandas |
+| [teste-ab-decisao](https://github.com/CarvalhoO3/teste-ab-decisao) | 2,557 real A/B tests: SRM check, power, confidence interval and a launch decision | SQL · Python · pandas |
+| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | Fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard | SQL · Python · pandas |
+| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | 4.3 million consumer complaints from Consumidor.gov.br, SQL and interactive dashboard | SQL · Python · pandas |
+
+### For businesses
+
+| Project | What it does | Stack |
+|---|---|---|
+| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | Employee turnover, risk factors and logistic regression | SQL · Python · pandas |
+| [contas-a-receber-pme](https://github.com/CarvalhoO3/contas-a-receber-pme) | Accounts receivable of a fictional distributor, aging, DSO and cash forecast | SQL · Python · pandas |
+
+### Brazilian public data
+
+| Project | What it does | Stack |
+|---|---|---|
+| [pix-municipios-brasil](https://github.com/CarvalhoO3/pix-municipios-brasil) | Pix adoption in 5,570 Brazilian cities, 73 months of central bank data, SQL and a map | SQL · Python · pandas |
+
+### Personal use
+
+| Project | What it does | Stack |
+|---|---|---|
+| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | Savings vs. CDI after inflation, Brazilian Central Bank series | SQL · Python · pandas |
+| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | Splits a bank statement into categories and finds recurring charges | SQL · Python · pandas |
+<!-- projetos-dados:fim -->
+
+### Studies
+
+| Project | What it does | Stack |
+|---|---|---|
 | [Projetos-Python](https://github.com/CarvalhoO3/Projetos-Python) | Python projects, from basic to advanced | Python |
 | [Estudos-Java](https://github.com/CarvalhoO3/Estudos-Java) | Java fundamentals and OOP | Java |
 | [Projetos-C](https://github.com/CarvalhoO3/Projetos-C) | C/C++ exercises and projects | C · C++ |

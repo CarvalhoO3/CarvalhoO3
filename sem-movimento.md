@@ -22,18 +22,43 @@ Trabalho com SQL, Python (pandas), JavaScript/TypeScript e Java. Gosto de proble
 
 **Portfólio com os painéis:** [carvalhoo3.github.io](https://carvalhoo3.github.io/)
 
+<!-- projetos-dados:inicio -->
+### Em destaque
+
 | Projeto | O que faz | Stack |
 |---|---|---|
-| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Análise de dados:** 97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel | SQL · Python · pandas |
-| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | **Análise de dados:** 4,3 milhões de reclamações do Consumidor.gov.br, SQL e painel interativo | SQL · Python · pandas |
-| [contas-a-receber-pme](https://github.com/CarvalhoO3/contas-a-receber-pme) | **Análise de dados:** contas a receber de uma distribuidora fictícia, aging, DSO e previsão de caixa | SQL · Python · pandas |
-| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Análise de dados:** preços da ANP em 422 postos de Campinas e região, SQL e painel | SQL · Python · pandas |
-| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Análise de dados:** rotatividade de funcionários, fatores de risco e regressão logística | SQL · Python · pandas |
-| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Análise de dados:** poupança x CDI descontando a inflação, séries do Banco Central | SQL · Python · pandas |
-| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | **Ferramenta de dados:** separa o extrato do banco por categoria e acha cobranças fixas | SQL · Python · pandas |
-| [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Central operacional: tarefas, clientes e rotinas em um só painel | HTML · CSS · JS |
-| [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Painel de vendas, clientes, financeiro e onboarding pós-compra | TypeScript |
-| [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Página de totem interativo comemorativo | HTML |
+| [margem-viva-estudo](https://github.com/CarvalhoO3/margem-viva-estudo) | Produto próprio de ponta a ponta: Firebase, Cloudflare Worker, OAuth com o Mercado Livre e 240 testes | Firebase (Auth · Firestore · Hosting) |
+| [raio-x-vendedor-ml](https://github.com/CarvalhoO3/raio-x-vendedor-ml) | Ferramenta no navegador: margem real por anúncio do Mercado Livre, curva ABC e o que fazer | SQL · Python · Playwright |
+| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | 97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel | SQL · Python · pandas |
+| [teste-ab-decisao](https://github.com/CarvalhoO3/teste-ab-decisao) | 2.557 testes A/B reais: checagem de SRM, poder, intervalo de confiança e decisão | SQL · Python · pandas |
+| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | Preços da ANP em 422 postos de Campinas e região, SQL e painel | SQL · Python · pandas |
+| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | 4,3 milhões de reclamações do Consumidor.gov.br, SQL e painel interativo | SQL · Python · pandas |
+
+### Para empresas
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | Rotatividade de funcionários, fatores de risco e regressão logística | SQL · Python · pandas |
+| [contas-a-receber-pme](https://github.com/CarvalhoO3/contas-a-receber-pme) | Contas a receber de uma distribuidora fictícia, aging, DSO e previsão de caixa | SQL · Python · pandas |
+
+### Dados públicos do Brasil
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [pix-municipios-brasil](https://github.com/CarvalhoO3/pix-municipios-brasil) | Pix em 5.570 cidades, 73 meses de dados do Banco Central, SQL e painel com mapa | SQL · Python · pandas |
+
+### Para uso pessoal
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | Poupança x CDI descontando a inflação, séries do Banco Central | SQL · Python · pandas |
+| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | Separa o extrato do banco por categoria e acha cobranças fixas | SQL · Python · pandas |
+<!-- projetos-dados:fim -->
+
+### Estudos
+
+| Projeto | O que faz | Stack |
+|---|---|---|
 | [Projetos-Python](https://github.com/CarvalhoO3/Projetos-Python) | Projetos em Python, do básico ao avançado | Python |
 | [Estudos-Java](https://github.com/CarvalhoO3/Estudos-Java) | Fundamentos e orientação a objetos em Java | Java |
 | [Projetos-C](https://github.com/CarvalhoO3/Projetos-C) | Exercícios e projetos em C/C++ | C · C++ |
