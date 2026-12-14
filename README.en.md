@@ -1,68 +1,43 @@
-<p align="right">
-<a href="README.md"><img src="assets/btn-pt.svg" alt="PT · Português" height="36"></a> <a href="README.en.md"><img src="assets/btn-en-on.svg" alt="EN · English" height="36"></a> <a href="sem-movimento.md"><img src="assets/btn-static-en.svg" alt="No motion" height="36"></a>
-</p>
+[Versão em português](README.md)
 
-<p align="center">
-  <img src="assets/banner-en.svg" alt="Luan Carvalho · data, automation and AI" width="100%">
-</p>
+# Luan Carvalho
 
-## Luan Carvalho
+Junior data analyst. I work with SQL and Python (pandas) and build reports in Power BI. I live in Amparo, near Campinas (Brazil), and I'm looking for a role in the Campinas area or remote.
 
-**Computer Science student (5th of 8 semesters) · Amparo, Brazil**
+I have worked as a data analyst since July 2026. Before that, I automated spreadsheets and reports in Python at my previous job. I'm studying Computer Science (5th of 8 semesters).
 
-I build tools that take manual work out of the way: data dashboards, automations and AI assistants, mainly for marketplace sellers.
+Portfolio with the dashboards for every project: **https://carvalhoo3.github.io/**
 
-I work with SQL, Python (pandas), JavaScript/TypeScript and Java. I like concrete problems: understand the numbers, automate what repeats, and ship something that works day to day.
+## Three projects to start with
 
-<p>
-<a href="#projects"><img src="assets/btn-projects.svg" alt="Projects" height="36"></a> <a href="#stack"><img src="assets/btn-stack.svg" alt="Stack" height="36"></a> <a href="#in-progress"><img src="assets/btn-progress.svg" alt="In progress" height="36"></a> <a href="#activity"><img src="assets/btn-activity.svg" alt="Activity" height="36"></a> <a href="#contact"><img src="assets/btn-contact.svg" alt="Contact" height="36"></a>
-</p>
+### [Headline A/B tests](https://github.com/CarvalhoO3/teste-ab-decisao)
 
-## Projects
+Real A/B tests from Upworthy. The dataset has 22,743 tests, 3,222 of them compare a headline with and without a question, and 2,557 were left after I removed the ones that failed the traffic split check (SRM). Question headlines had a 10.7% lower click-through rate, so the call was not to adopt them. I wrote the hypothesis and the decision rule before opening the data. Across the whole dataset, the same check found 3,530 tests with a broken randomization.
 
-**Portfolio with the dashboards:** [carvalhoo3.github.io](https://carvalhoo3.github.io/)
+SQL, Python, scipy, statsmodels · [dashboard](https://carvalhoo3.github.io/teste-ab-decisao/painel.html)
 
-| Project | What it does | Stack |
-|---|---|---|
-| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Data analysis:** 97k real e-commerce orders, 6 SQL queries, charts and a one-page dashboard | SQL · Python · pandas |
-| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | **Data analysis:** 4.3 million consumer complaints from Consumidor.gov.br, SQL and interactive dashboard | SQL · Python · pandas |
-| [contas-a-receber-pme](https://github.com/CarvalhoO3/contas-a-receber-pme) | **Data analysis:** accounts receivable of a fictional distributor, aging, DSO and cash forecast | SQL · Python · pandas |
-| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Data analysis:** fuel prices from 422 gas stations in the Campinas region (ANP open data), SQL and dashboard | SQL · Python · pandas |
-| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Data analysis:** employee turnover, risk factors and logistic regression | SQL · Python · pandas |
-| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Data analysis:** savings vs. CDI after inflation, Brazilian Central Bank series | SQL · Python · pandas |
-| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | **Data tool:** splits a bank statement into categories and finds recurring charges | SQL · Python · pandas |
-| [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Operations hub: tasks, clients and routines in one dashboard | HTML · CSS · JS |
-| [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Sales, clients, finance and post-purchase onboarding dashboard | TypeScript |
-| [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Interactive commemorative kiosk page | HTML |
-| [Projetos-Python](https://github.com/CarvalhoO3/Projetos-Python) | Python projects, from basic to advanced | Python |
-| [Estudos-Java](https://github.com/CarvalhoO3/Estudos-Java) | Java fundamentals and OOP | Java |
-| [Projetos-C](https://github.com/CarvalhoO3/Projetos-C) | C/C++ exercises and projects | C · C++ |
+### [Sales of a Brazilian e-commerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce)
 
-Private work includes automated account reports, margin dashboards for sellers and a support assistant with OCR and local AI (Ollama + Llama).
+97,905 public orders from 2017 and 2018. When delivery is on time, the average review score is 4.28. With 8 or more days of delay, it drops to 1.69. Only 3.0% of customers bought again. The questions were answered in SQL, and the Power BI report has a star schema and DAX measures.
 
-## Stack
+SQL, Python, pandas, Power BI · [dashboard](https://carvalhoo3.github.io/analise-vendas-ecommerce/painel.html)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,sqlite,java,cpp,c,js,ts,html,css,nodejs,react,firebase,cloudflare,git,github,linux,vscode&theme=dark" alt="Stack">
-</p>
+### [Consumer complaints on Consumidor.gov.br](https://github.com/CarvalhoO3/reclamacoes-consumidor)
 
-## In progress
+4,278,888 closed complaints from Dec/2025 to Nov/2026, processed in SQL. Recomputed with the official method, 80.9% show up as resolved, because the index counts a complaint the consumer never rated as resolved. Counting only the rated ones, the rate is 37.7%.
 
-- **Marketplace profit analysis** · cost, fees and shipping for every listing in one dashboard.
-- **Automated reports** · weekly data read and delivered, running in the cloud (Cloudflare Workers).
-- **Local AI** · ticket triage with OCR and a model running on-premise, no API costs.
+SQL, Python, pandas · [dashboard](https://carvalhoo3.github.io/reclamacoes-consumidor/painel.html)
 
-## Activity
+## What I'm working on
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CarvalhoO3&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0d10&title_color=ff8a00&icon_color=ff8a00&text_color=c9d1d9&border_color=2a3038" alt="Stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarvalhoO3&layout=compact&langs_count=6&bg_color=0b0d10&title_color=ff8a00&icon_color=ff8a00&text_color=c9d1d9&border_color=2a3038" alt="Top languages">
-</p>
+Moving the [Campinas fuel prices project](https://github.com/CarvalhoO3/preco-combustiveis-campinas) to a pipeline with dbt and DuckDB, with data tests.
+
+## Tools
+
+SQL (SQLite, DuckDB), Python (pandas, matplotlib, scipy, statsmodels), Power BI (DAX and Power Query), Excel and Git.
+
+The other data projects are in the portfolio (mostly in Portuguese). Projetos-Python, Estudos-Java and Projetos-C are study repositories.
 
 ## Contact
 
-<p>
-  <a href="https://www.linkedin.com/in/luan-carvalh0/"><img src="https://img.shields.io/badge/LinkedIn-14171c?style=for-the-badge&logo=linkedin&logoColor=ff8a00" alt="LinkedIn"></a>
-  <a href="mailto:lukeluan242@gmail.com"><img src="https://img.shields.io/badge/E--mail-14171c?style=for-the-badge&logo=gmail&logoColor=ff8a00" alt="E-mail"></a>
-  <a href="https://github.com/CarvalhoO3"><img src="https://img.shields.io/badge/GitHub-14171c?style=for-the-badge&logo=github&logoColor=ff8a00" alt="GitHub"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/luan-carvalh0/) · [lukeluan242@gmail.com](mailto:lukeluan242@gmail.com)
