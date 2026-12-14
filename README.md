@@ -2,7 +2,7 @@
 
 # Luan Carvalho
 
-Analista de dados júnior. Trabalho com SQL e Python (pandas) e monto relatórios em Power BI. Moro em Amparo (SP) e procuro vaga em Campinas e região ou remota.
+Analista de dados júnior. Trabalho com SQL e Python (pandas) e monto relatórios em Power BI. Moro em Amparo (SP), perto de Campinas.
 
 Estou no cargo de analista de dados desde julho de 2026. Antes, automatizei planilhas e relatórios em Python no emprego anterior. Curso Ciência da Computação (5º de 8 semestres).
 

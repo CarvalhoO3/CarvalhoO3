@@ -2,7 +2,7 @@
 
 # Luan Carvalho
 
-Junior data analyst. I work with SQL and Python (pandas) and build reports in Power BI. I live in Amparo, near Campinas (Brazil), and I'm looking for a role in the Campinas area or remote.
+Junior data analyst. I work with SQL and Python (pandas) and build reports in Power BI. I live in Amparo, near Campinas (Brazil).
 
 I have worked as a data analyst since July 2026. Before that, I automated spreadsheets and reports in Python at my previous job. I'm studying Computer Science (5th of 8 semesters).
 
