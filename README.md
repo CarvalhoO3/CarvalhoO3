@@ -1,43 +1,68 @@
-[English version](README.en.md)
+<p align="right">
+<a href="README.md"><img src="assets/btn-pt-on.svg" alt="PT · Português" height="36"></a> <a href="README.en.md"><img src="assets/btn-en.svg" alt="EN · English" height="36"></a> <a href="sem-movimento.md"><img src="assets/btn-static.svg" alt="Sem movimento" height="36"></a>
+</p>
 
-# Luan Carvalho
+<p align="center">
+  <img src="assets/banner-pt.svg" alt="Luan Carvalho · dados, automação e IA" width="100%">
+</p>
 
-Analista de dados júnior. Trabalho com SQL e Python (pandas) e monto relatórios em Power BI. Moro em Amparo (SP), perto de Campinas.
+## Luan Carvalho
 
-Estou no cargo de analista de dados desde julho de 2026. Antes, automatizei planilhas e relatórios em Python no emprego anterior. Curso Ciência da Computação (5º de 8 semestres).
+**Estudante de Ciência da Computação (5º de 8 semestres) · Amparo, SP**
 
-Portfólio com os painéis de todos os projetos: **https://carvalhoo3.github.io/**
+Construo ferramentas que tiram trabalho manual do caminho: painéis de dados, automações e assistentes com IA, principalmente para quem vende em marketplace.
 
-## Três projetos para começar
+Trabalho com SQL, Python (pandas), JavaScript/TypeScript e Java. Gosto de problema concreto: entender o número, automatizar o que se repete e entregar algo que funcione no dia a dia.
 
-### [Teste A/B de títulos](https://github.com/CarvalhoO3/teste-ab-decisao)
+<p>
+<a href="#projetos"><img src="assets/btn-projetos.svg" alt="Projetos" height="36"></a> <a href="#tecnologias"><img src="assets/btn-tecnologias.svg" alt="Tecnologias" height="36"></a> <a href="#em-andamento"><img src="assets/btn-andamento.svg" alt="Em andamento" height="36"></a> <a href="#atividade"><img src="assets/btn-atividade.svg" alt="Atividade" height="36"></a> <a href="#contato"><img src="assets/btn-contato.svg" alt="Contato" height="36"></a>
+</p>
 
-Testes A/B reais do Upworthy. A base tem 22.743 testes, 3.222 deles comparam título com e sem pergunta, e 2.557 sobraram depois que tirei os que falharam na checagem de divisão do tráfego (SRM). Com o título em forma de pergunta, a taxa de cliques caiu 10,7%, e a recomendação foi não adotar. Escrevi a hipótese e a regra de decisão antes de abrir os dados. Na base inteira, a mesma checagem achou 3.530 testes com o sorteio quebrado.
+## Projetos
 
-SQL, Python, scipy, statsmodels · [painel](https://carvalhoo3.github.io/teste-ab-decisao/painel.html)
+**Portfólio com os painéis:** [carvalhoo3.github.io](https://carvalhoo3.github.io/)
 
-### [Vendas de um e-commerce brasileiro](https://github.com/CarvalhoO3/analise-vendas-ecommerce)
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [analise-vendas-ecommerce](https://github.com/CarvalhoO3/analise-vendas-ecommerce) | **Análise de dados:** 97 mil pedidos reais de e-commerce, 6 consultas SQL, gráficos e painel | SQL · Python · pandas |
+| [reclamacoes-consumidor](https://github.com/CarvalhoO3/reclamacoes-consumidor) | **Análise de dados:** 4,3 milhões de reclamações do Consumidor.gov.br, SQL e painel interativo | SQL · Python · pandas |
+| [contas-a-receber-pme](https://github.com/CarvalhoO3/contas-a-receber-pme) | **Análise de dados:** contas a receber de uma distribuidora fictícia, aging, DSO e previsão de caixa | SQL · Python · pandas |
+| [preco-combustiveis-campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) | **Análise de dados:** preços da ANP em 422 postos de Campinas e região, SQL e painel | SQL · Python · pandas |
+| [painel-rh-rotatividade](https://github.com/CarvalhoO3/painel-rh-rotatividade) | **Análise de dados:** rotatividade de funcionários, fatores de risco e regressão logística | SQL · Python · pandas |
+| [rendimento-real-poupanca-cdi](https://github.com/CarvalhoO3/rendimento-real-poupanca-cdi) | **Análise de dados:** poupança x CDI descontando a inflação, séries do Banco Central | SQL · Python · pandas |
+| [gastos-por-categoria](https://github.com/CarvalhoO3/gastos-por-categoria) | **Ferramenta de dados:** separa o extrato do banco por categoria e acha cobranças fixas | SQL · Python · pandas |
+| [all-in-one](https://github.com/CarvalhoO3/all-in-one) | Central operacional: tarefas, clientes e rotinas em um só painel | HTML · CSS · JS |
+| [painel-kiwify](https://github.com/CarvalhoO3/painel-kiwify) | Painel de vendas, clientes, financeiro e onboarding pós-compra | TypeScript |
+| [totem-casp-90anos](https://github.com/CarvalhoO3/totem-casp-90anos) | Página de totem interativo comemorativo | HTML |
+| [Projetos-Python](https://github.com/CarvalhoO3/Projetos-Python) | Projetos em Python, do básico ao avançado | Python |
+| [Estudos-Java](https://github.com/CarvalhoO3/Estudos-Java) | Fundamentos e orientação a objetos em Java | Java |
+| [Projetos-C](https://github.com/CarvalhoO3/Projetos-C) | Exercícios e projetos em C/C++ | C · C++ |
 
-97.905 pedidos públicos de 2017 e 2018. Quando a entrega chega no prazo, a nota média do cliente é 4,28. Com 8 dias ou mais de atraso, cai para 1,69. Só 3,0% dos clientes voltaram a comprar. As perguntas foram respondidas em SQL, e o relatório em Power BI tem modelo estrela e medidas DAX.
+Também tenho projetos privados: relatórios automáticos de contas, painéis de margem para vendedores e um assistente técnico com OCR e IA local (Ollama + Llama).
 
-SQL, Python, pandas, Power BI · [painel](https://carvalhoo3.github.io/analise-vendas-ecommerce/painel.html)
+## Tecnologias
 
-### [Reclamações no Consumidor.gov.br](https://github.com/CarvalhoO3/reclamacoes-consumidor)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sqlite,java,cpp,c,js,ts,html,css,nodejs,react,firebase,cloudflare,git,github,linux,vscode&theme=dark" alt="Tecnologias">
+</p>
 
-4.278.888 reclamações finalizadas de dez/2025 a nov/2026, tratadas em SQL. Recalculando pelo método oficial, 80,9% aparecem como resolvidas, porque o índice conta como resolvida a reclamação que o consumidor deixou sem avaliar. Contando só quem avaliou, a taxa fica em 37,7%.
+## Em andamento
 
-SQL, Python, pandas · [painel](https://carvalhoo3.github.io/reclamacoes-consumidor/painel.html)
+- **Análise de lucro para marketplace** · custo, tarifa e frete de cada anúncio em um painel só.
+- **Relatórios automáticos** · leitura de dados semanais e envio pronto, rodando na nuvem (Cloudflare Workers).
+- **IA local** · triagem de chamados com OCR e modelo rodando na própria máquina, sem custo de API.
 
-## No que estou trabalhando
+## Atividade
 
-Levando o [projeto de preços de combustível em Campinas](https://github.com/CarvalhoO3/preco-combustiveis-campinas) para um pipeline com dbt e DuckDB, com testes de dados.
-
-## Ferramentas
-
-SQL (SQLite, DuckDB), Python (pandas, matplotlib, scipy, statsmodels), Power BI (DAX e Power Query), Excel e Git.
-
-Os outros projetos de dados estão no portfólio. Projetos-Python, Estudos-Java e Projetos-C são repositórios de estudo.
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CarvalhoO3&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0d10&title_color=ff8a00&icon_color=ff8a00&text_color=c9d1d9&border_color=2a3038" alt="Estatísticas">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarvalhoO3&layout=compact&langs_count=6&bg_color=0b0d10&title_color=ff8a00&icon_color=ff8a00&text_color=c9d1d9&border_color=2a3038" alt="Linguagens">
+</p>
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/luan-carvalh0/) · [lukeluan242@gmail.com](mailto:lukeluan242@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/luan-carvalh0/"><img src="https://img.shields.io/badge/LinkedIn-14171c?style=for-the-badge&logo=linkedin&logoColor=ff8a00" alt="LinkedIn"></a>
+  <a href="mailto:lukeluan242@gmail.com"><img src="https://img.shields.io/badge/E--mail-14171c?style=for-the-badge&logo=gmail&logoColor=ff8a00" alt="E-mail"></a>
+  <a href="https://github.com/CarvalhoO3"><img src="https://img.shields.io/badge/GitHub-14171c?style=for-the-badge&logo=github&logoColor=ff8a00" alt="GitHub"></a>
+</p>
